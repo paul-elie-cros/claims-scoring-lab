@@ -1,5 +1,7 @@
 # claims-scoring-lab
 
+[![pipeline](https://github.com/paul-elie-cros/claims-scoring-lab/actions/workflows/pipeline.yml/badge.svg)](https://github.com/paul-elie-cros/claims-scoring-lab/actions/workflows/pipeline.yml)
+
 A small project I built after the Scoring course of my M2 (Economics of Global Risks, TSE). In the course we modelled default risk with logistic regression and trees. I wanted to try the same tools on something closer to insurance, so I took a health portfolio of employer clients and asked which members are likely to have a large claim next year.
 
 **The data is simulated.** I do not have access to real claims, so `src/simulate.py` generates a fake portfolio: 200 client companies, 13,886 members and about 324,000 claims over 2023 to 2025. I wrote the rules, so the results say how the methods behave, not how real insurers' portfolios behave.
